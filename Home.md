@@ -23,7 +23,7 @@ Check out our blog post on [this](http://systers-opensource.blogspot.com/2016/02
 
 1. Go through the READ ME file first
 2. Fork the project, checkout and build. 
-3. See whether there are any open issues in the issue list which are unassigned, if yes you can comment on the issue saying you like to fix that issue. If the issue is a valid and required one, one of our community members will reply. Sometimes they may ask clarifications, root cause analysis and a high level design before assigning the issue. They will give their suggestions on the design and implementation if required. 
+3. See whether there are any open issues in the issue list which are unassigned (tagged "free"), if yes you can comment on the issue saying you like to fix that issue. If the issue is a valid and required one, one of our community members will reply. Sometimes they may ask clarifications, root cause analysis and a high level design before assigning the issue. They will give their suggestions on the design and implementation if required. 
 4. Once you get the issue assigned to yourself, you can send a PR
 5. Community members will review your PR and give their suggestions on improvements if required. When your PR is ready to be merged, they will merge it.
 
