@@ -40,6 +40,18 @@ When you are creating a new class or a method, do not forget to add class/method
         }
  }
 ```
+## Adding images
+    * res/ -> drawable/ Bitmap files (.png, .9.png, .jpg, .gif) or XML files that are compiled into the following drawable resource subtypes:
+
+                     -  Bitmap files
+                     -  Nine-Patches (re-sizable bitmaps)
+                     -  State lists
+                     -  Shapes
+                     -  Animation drawables
+                     -  Other drawables 
+
+    * res/ -> mipmap/ Drawable files for different launcher icon densities. For more information on managing launcher icons with mipmap/
+
 
 ## Commits
 1. Use meaningful commit messages
