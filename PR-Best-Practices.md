@@ -50,7 +50,7 @@ When you are creating a new class or a method, do not forget to add class/method
                      -  Animation drawables
                      -  Other drawables 
 
-    * res/ -> mipmap/ Drawable files for different launcher icon densities. For more information on managing launcher icons with mipmap/
+    * res/ -> mipmap/ Drawable files for different launcher icon densities. 
 
 
 ## Commits
