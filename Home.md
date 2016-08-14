@@ -1,4 +1,4 @@
-# GSoC 2016 FAQ
+# GSoC FAQ
 
 #### Who are we?
 
