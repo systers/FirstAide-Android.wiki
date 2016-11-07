@@ -58,3 +58,4 @@ When you are creating a new class or a method, do not forget to add class/method
 2. Do not over commit. (Do not include multiple commits for a small change)
 3. Do not add the merge commits to the PR
 4. Usually use a single commit for a single issue, unless the issues are related or contain a significant code change.
+5. There are certain kind of files you do not add to source control. If you already don't know about them, please do a quick search and find them and remove them from your commit. 
