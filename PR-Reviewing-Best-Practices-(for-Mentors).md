@@ -4,3 +4,4 @@
 4. When merging, if the PR is for a small change and it contains unnecessary number of commits squash it before you merge it by giving a meaningful commit message.
 5. If the number of commits are justifiable and with good commit messages, merge it normally.
 6. If the PR resolves an issue, close the issue from the issue list adding the comment "fixed via #PR".
+7. Last but most important, verify that the PR is sent to the develop branch, not to the master branch.
