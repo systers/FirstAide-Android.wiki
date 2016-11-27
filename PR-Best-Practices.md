@@ -59,3 +59,10 @@ When you are creating a new class or a method, do not forget to add class/method
 3. Do not add the merge commits to the PR
 4. Usually use a single commit for a single issue, unless the issues are related or contain a significant code change.
 5. There are certain kind of files you do not add to source control. If you already don't know about them, please do a quick search and find them and remove them from your commit. 
+
+## General
+1. When sending a PR have an appropriate title referencing the issue which it solves.
+2. If it is a UI change, add a screen shot of the new/fixed UI.
+3. Have a short description on what has gone wrong (like a root cause analysis and description of the fix), if that information is not already present in the issue.
+4. Do not ask us to review it in a separate comment. We will review it anyway.
+
